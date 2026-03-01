@@ -1,0 +1,17 @@
+[project]
+name = "todox-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi[standard]>=0.134.0",
+    "orjson>=3.11.7",
+    "psycopg-pool>=3.3.0",
+    "psycopg[binary]>=3.3.3",
+    "pyjwt>=2.11.0",
+    "python-dotenv>=1.2.1",
+    "scalar-fastapi>=1.6.2",
+    "yoyo-migrations>=9.0.0",
+]
