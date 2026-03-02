@@ -12,8 +12,6 @@ security = HTTPBearer()
 def verify_token(credentials: HTTPAuthorizationCredentials = Depends(security)):
     token = credentials.credentials
 
-    print(token.split(" ")[1])
-
     try:
         payload = jwt.decode(
             token.split(" ")[1],
